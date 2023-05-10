@@ -1,10 +1,9 @@
-# How to migrate project to entry
 
 NPM package `@enigmatry/angular-building-blocks` is no longer maintained and will be removed in the future.
 
 It is replaced with `@enigmatry/entry-table` and `@enigmatry/entry-form` packages.
 
-### Prerequisites
+## Prerequisites
 
 Project backend is migrated to use Enigmatry.Entry nuget packages and CodeGeneration package is updated to the latest version.
 
@@ -16,7 +15,7 @@ dotnet tool uninstall enigmatry.codegeneration.console -g
 dotnet tool update -g --add-source https://api.nuget.org/v3/index.json --ignore-failed-sources Enigmatry.Entry.CodeGeneration.Tools
 ```
 
-### Remove packages
+## Remove packages
 
 ```npm
 npm uninstall @enigmatry/angular-building-blocks
@@ -26,15 +25,14 @@ npm uninstall @enigmatry/formly-extensions
 
 Remove `.npmrc` file.
 
-### Install packages
+## Install packages
 
 ```npm
 npm i @enigmatry/entry-table
 
 npm i @enigmatry/entry-form
 ```
-
-#### Update to latest version
+Update to latest version
 
 ```npm
 npm i @enigmatry/eslint-config
@@ -46,7 +44,7 @@ npm i @enigmatry/scss-foundation
 
 `@enigmatry` packages will be resolved from public repository.
 
-### Fix imports and update renamed modules
+## Fix imports and update renamed modules
 
 | Import path | Summary of changes
 |-|-|
@@ -68,6 +66,6 @@ npm i @enigmatry/scss-foundation
 | SCSS using `scss-foundation/src/layout/grid` | Replaced by `scss-foundation/src/modules/layout/grid` |
 | SCSS using `angular-building-blocks/styles/partials/theming` | Replaced by 2 usings `entry-table/src/styles/partials/theming` & `entry-form/src/styles/partials/theming` |
 
-### Run the code generation
+## Run the code generation
 
 Regenerate all components. Components and import paths will be adjusted to use new `entry-table` and `entry-form` modules in the generated code.
