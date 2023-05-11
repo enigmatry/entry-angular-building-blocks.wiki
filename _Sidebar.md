@@ -2,5 +2,5 @@
 * [Migrate project to Entry](wiki/Migrate-project-to-Entry)
 # [Components](wiki/Components)
 * [Autocomplete](wiki/Autocomplete-component)
-* [Ckeditor](wiki/Ckeditor-component)
 * [DateTimePicker](wiki/DateTimePicker-component)
+* [Ckeditor](wiki/Ckeditor-component)
