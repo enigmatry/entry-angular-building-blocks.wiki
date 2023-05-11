@@ -1,4 +1,4 @@
-# [Home](wiki)
+# [Home](.)
 * [Migrate project to Entry](wiki/Migrate-project-to-Entry)
 # [Entry table](wiki/Entry-table)
 # [Entry form](wiki/Entry-form)
