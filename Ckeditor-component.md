@@ -35,3 +35,26 @@ import ClassicEditor from '@ckeditor/ckeditor5-build-classic';
 })
 export class CkeditorDemoModule { }
 ```
+
+## API reference
+
+### Module
+```typescript
+import {FormlyCkeditorModule} from '@enigmatry/entry-form';
+```
+
+### Types
+```typescript
+const ENTRY_CKEDITOR_OPTIONS = new InjectionToken<EntryCkeditorOptions>('EntryCkeditorOptions');
+
+interface EntryCkeditorOptions {
+  build: CKEditor5.EditorConstructor;
+  config?: CKEditor5.Config;
+}
+```
+
+EntryCkeditorOptions 
+| Name | Description |
+| ----------- | ----------- |
+| build: CKEditor5.EditorConstructor | [CKEditor 5 predefined builds](https://ckeditor.com/docs/ckeditor5/latest/installation/getting-started/predefined-builds.html) or [create a custom one](https://ckeditor.com/docs/ckeditor5/latest/installation/frameworks/angular.html#using-a-custom-ckeditor-5-build)|
+| config?: CKEditor5.Config | [CKeditor 5 configuration](https://ckeditor.com/docs/ckeditor5/latest/installation/getting-started/configuration.html)|
