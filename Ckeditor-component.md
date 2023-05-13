@@ -16,7 +16,7 @@ import ClassicEditor from '@ckeditor/ckeditor5-build-classic';
 
 @NgModule({
   declarations: [
-    CkeditorDemoComponent
+    DemoComponent
   ],
   imports: [
     CommonModule,
@@ -33,7 +33,7 @@ import ClassicEditor from '@ckeditor/ckeditor5-build-classic';
       }
     }]
 })
-export class CkeditorDemoModule { }
+export class DemoModule { }
 ```
 
 ## API reference
