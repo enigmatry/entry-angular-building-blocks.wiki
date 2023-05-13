@@ -1,5 +1,3 @@
-# Ckeditor component
-
 ## How to use
 
 In your Angular project install one of the [CKEditor 5 predefined builds](https://ckeditor.com/docs/ckeditor5/latest/installation/getting-started/predefined-builds.html) or [create a custom one](https://ckeditor.com/docs/ckeditor5/latest/installation/frameworks/angular.html#using-a-custom-ckeditor-5-build).
