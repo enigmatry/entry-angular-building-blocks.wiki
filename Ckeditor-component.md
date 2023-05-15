@@ -1,6 +1,6 @@
 ## Intro
 
-Ckeditor component is a [custom formly field](https://formly.dev/docs/guide/custom-formly-field/) type created for [ckeditor v5](https://ckeditor.com/ckeditor-5/)
+Ckeditor component is a [custom formly field](https://formly.dev/docs/guide/custom-formly-field/) type created for [CKEditor 5](https://ckeditor.com/ckeditor-5/).
 
 ## How to use
 
