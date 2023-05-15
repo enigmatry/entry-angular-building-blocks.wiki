@@ -1,3 +1,7 @@
+## Intro
+
+Ckeditor component is a [custom formly field](https://formly.dev/docs/guide/custom-formly-field/) type created for [ckeditor v5](https://ckeditor.com/ckeditor-5/)
+
 ## How to use
 
 In your Angular project install one of the [CKEditor 5 predefined builds](https://ckeditor.com/docs/ckeditor5/latest/installation/getting-started/predefined-builds.html) or [create a custom one](https://ckeditor.com/docs/ckeditor5/latest/installation/frameworks/angular.html#using-a-custom-ckeditor-5-build).
