@@ -1,6 +1,8 @@
 ## Intro
 
-Date-time picker component is a [custom formly field](https://formly.dev/docs/guide/custom-formly-field/) type created for [@angular-material-components/datetime-picker](https://h2qutc.github.io/angular-material-components)
+Date-time picker component is a [custom formly field](https://formly.dev/docs/guide/custom-formly-field/) type created for [@angular-material-components/datetime-picker](https://h2qutc.github.io/angular-material-components).
+
+Component is registered in module ```{ FormlyDateTimePickerModule }``` that can be imported from ```'@enigmatry/entry-form/date-time-picker'```.
 
 ## How to use
 
@@ -10,7 +12,7 @@ In your Angular project install the [@angular-material-components/datetime-picke
 npm install --save  @angular-material-components/datetime-picker
 ```
 
-Add ```FormlyDateTimePickerModule``` to modules whose components will be using the date-time-picker in their templates or shared formly extensions module and provide ```NgxMatDateAdapter``` and ```NGX_MAT_DATE_FORMATS```.
+To register formly type add the ```FormlyDateTimePickerModule``` to modules whose components will be using the date-time-picker in their templates or shared formly extensions module and provide ```NgxMatDateAdapter`` (see [Choosing a date implementation](#choosing-a-date-implementation))
 
 ```typescript
 import { FormlyDateTimePickerModule } from '@enigmatry/entry-form/date-time-picker';
@@ -28,15 +30,12 @@ import { FormlyDateTimePickerModule } from '@enigmatry/entry-form/date-time-pick
       provide: NgxMatDateAdapter,
       useClass: NgxMatDateFnsAdapter,
       deps: [MAT_DATE_LOCALE]
-    },
-    {
-      provide: NGX_MAT_DATE_FORMATS,
-      useValue: DATE_TIME_FORMATS
     }
   ]
 })
 export class DemoModule { }
 ```
 
-## API reference
+## Choosing a date implementation
+
 
