@@ -44,7 +44,7 @@ builder.DateTimePickerFormControl(x => x.ExpiresOn).
 
 ## Choosing a date implementation
 
-Date time picker can work with a variety of different date implementations. Use one of the build in date adapters by importing  modules:
+Date time picker can work with a variety of different date implementations. Use one of the build in date adapters by importing one of the provided modules:
 
 |                       	| **NgxMatNativeDateModule** 	| **NgxMatMomentModule**                                                              	|
 |-----------------------	|----------------------------	|-------------------------------------------------------------------------------------	|
