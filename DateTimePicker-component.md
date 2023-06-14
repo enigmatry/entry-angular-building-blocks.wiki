@@ -1,6 +1,6 @@
 ## Intro
 
-Date-time picker component is a [custom formly field](https://formly.dev/docs/guide/custom-formly-field/) type created for [@angular-material-components/datetime-picker](https://github.com/h2qutc/angular-material-components)
+Date-time picker component is a [custom formly field](https://formly.dev/docs/guide/custom-formly-field/) type created for [@angular-material-components/datetime-picker](https://h2qutc.github.io/angular-material-components/datetimepicker)
 
 ## How to use
 
