@@ -57,4 +57,37 @@ Or create a custom date adapter.
 
 To use a custom date-fns date adapter:
 
+```
+npm install --save @angular/material-date-fns-adapter
+```
+
+```typescript
+
+import { nl } from 'date-fns/locale';
+import { MAT_DATE_LOCALE } from '@angular/material/core';
+
+import { NgxMatDateFnsAdapter } from '@enigmatry/entry-form/date-time-picker/date-fns-adapter';
+import { NgxMatDateAdapter } from '@angular-material-components/datetime-picker';
+
+@NgModule({
+  declarations: [
+    ...
+  ],
+  imports: [
+    ...
+  ],
+  providers: [
+  {
+    provide: MAT_DATE_LOCALE,
+    useValue: nl
+  },
+  {
+    provide: NgxMatDateAdapter,
+    useClass: NgxMatDateFnsAdapter,
+    deps: [MAT_DATE_LOCALE]
+  }
+  ]
+})
+export class SharedModule { }
+```
 
