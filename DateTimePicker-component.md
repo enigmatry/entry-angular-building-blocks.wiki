@@ -44,4 +44,19 @@ builder.DateTimePickerFormControl(x => x.ExpiresOn).
 
 ## Choosing a date implementation
 
+Date time picker can work with a variety of different date implementations.
+Use one of the provided ```NgxMatDateAdapter``` date modules:
 
+|                       	| **NgxMatNativeDateModule** 	| **NgxMatMomentModule**                                                              	|
+|-----------------------	|----------------------------	|-------------------------------------------------------------------------------------	|
+| **Date type**         	| Date                       	| Moment                                                                              	|
+| **Supported locales** 	| en-US                      	| [See project for details](https://github.com/moment/moment/tree/develop/src/locale) 	|
+| **Dependencies**      	| None                       	| [Moment.js](https://momentjs.com/)                                                  	|
+| **Import from**       	| @angular-material-components/datetime-picker    	| [@angular-material-components/moment-adapter](https://www.npmjs.com/package/@angular-material-components/moment-adapter)      	|
+
+To use NgxMatMomentModule: 
+   ```
+   npm install --save  @angular-material-components/moment-adapter
+   ```
+
+To use a custom date-fns date adapter module.
