@@ -36,6 +36,12 @@ import { FormlyDateTimePickerModule } from '@enigmatry/entry-form/date-time-pick
 export class DemoModule { }
 ```
 
+Configure field as date time field in code generator configuration using
+```csharp
+builder.DateTimePickerFormControl(x => x.ExpiresOn).
+```
+
+
 ## Choosing a date implementation
 
 
