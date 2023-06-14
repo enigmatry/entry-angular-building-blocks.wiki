@@ -12,7 +12,7 @@ In your Angular project install the [@angular-material-components/datetime-picke
 npm install --save  @angular-material-components/datetime-picker
 ```
 
-To register formly type add the ```FormlyDateTimePickerModule``` to modules whose components will be using the date-time-picker in their templates or shared formly extensions module and provide ```NgxMatDateAdapter`` (see [Choosing a date implementation](#choosing-a-date-implementation))
+To register formly type, add the ```FormlyDateTimePickerModule``` to modules whose components will be using the date-time-picker in their templates or shared formly extensions module and provide ```NgxMatDateAdapter`` (see [Choosing a date implementation](#choosing-a-date-implementation))
 
 ```typescript
 import { FormlyDateTimePickerModule } from '@enigmatry/entry-form/date-time-picker';
